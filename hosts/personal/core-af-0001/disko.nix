@@ -3,7 +3,7 @@
     disk = {
       main = {
         type = "disk";
-        device = "/dev/sda";
+        device = "/dev/disk/by-id/ata-ST500DM002-1BD142_W2AQBJP3";
         content = {
           type = "gpt";
           partitions = {
@@ -11,7 +11,7 @@
               priority = 1;
               name = "ESP";
               start = "1M";
-              end = "1G";
+              end = "2G";
               type = "EF00";
               content = {
                 type = "filesystem";
@@ -24,7 +24,7 @@
               size = "100%";
               content = {
                 type = "luks";
-                name = "crypted"; 
+                name = "its-encrypted-dumbass"; 
                 settings = {
                   allowDiscards = true;
                 };
@@ -36,7 +36,9 @@
                       mountpoint = "/";
                     };
                     "/home" = {
-                      mountOptions = [ "compress=zstd" ];
+                      mountOptions = [
+                        "compress=zstd" 
+                      ];
                       mountpoint = "/home";
                     };
                     "/nix" = {

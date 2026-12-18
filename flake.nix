@@ -2,14 +2,14 @@
   description = "IaC";
   
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     
     sops-nix = {
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -18,18 +18,18 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     
-    venXlibre = {
-      url = "git+https://codeberg.org/takagemacoed/xlibre-overlay";
-    };
+    #venXlibre = {
+    #  url = "git+https://codeberg.org/takagemacoed/xlibre-overlay";
+    #};
     
-    noctalia = {
-      url = "github:noctalia-dev/noctalia/cachix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    #noctalia = {
+    #  url = "github:noctalia-dev/noctalia/cachix";
+    #  inputs.nixpkgs.follows = "nixpkgs";
+    #};
   
   };
 
-  outputs = inputs@{ self, nixpkgs, sops-nix, home-manager, disko, venXlibre, ... }:{
+  outputs = inputs@{ self, nixpkgs, sops-nix, home-manager, disko, ... }:{
   
     nixosConfigurations = {
       
@@ -51,8 +51,8 @@
             home-manager.users.core = import ./users/core/home.nix; 
 	    home-manager.users.alpha = import ./users/alpha/home.nix;
 	  }
-          venXlibre.nixosModules.overlay-xlibre-xserver
-	  venXlibre.nixosModules.overlay-all-xlibre-drivers
+          #venXlibre.nixosModules.overlay-xlibre-xserver
+	  #venXlibre.nixosModules.overlay-all-xlibre-drivers
 	];
       
       };

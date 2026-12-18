@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:{
+{config, pkgs, ... }:{
  
  # Options
 
@@ -10,7 +10,6 @@
   ./hardware.nix
   ./system.nix
   ./disko.nix
-  ./firewall.nix
 
   ../../../users/core/default.nix
   ../../../users/alpha/default.nix
@@ -48,7 +47,6 @@
   ../../../modules/desktop/windowmanager/i3.nix
   ../../../modules/desktop/displaymanager/ly.nix
   ../../../modules/desktop/tools/rofi.nix   
-  ../../../modules/desktop/tools/nitrogen.nix
   ../../../modules/desktop/tools/lxrandr.nix
 
   ../../../modules/utilities/emacs.nix
@@ -78,7 +76,7 @@
   ../../../modules/networking/dns.nix
   ../../../modules/networking/tor.nix
   ../../../modules/networking/networkmanager.nix
-  ../../../modules/networking/vpn/proton-vpn.nix
+  #../../../modules/networking/vpn/proton-vpn.nix
 
   ../../../modules/fonts/jetbrains-mono-nerdfonts.nix
   ../../../modules/fonts/windows-fonts.nix
