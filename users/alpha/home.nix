@@ -25,16 +25,12 @@
     ../../dotfiles/nord1/sway/sway-config;
   home.file.".config/rofi/config.rasi".source =
     ../../dotfiles/nord1/rofi/config.rasi;
-  home.file.".config/hypr/hyprland.conf".source =
-    ../../dotfiles/nord1/hypr/hyprland.conf;
   home.file.".config/hypr/hypridle.conf".source =
     ../../dotfiles/nord1/hypr/hypridle.conf;
   home.file.".config/hypr/hyprlock.conf".source =
     ../../dotfiles/nord1/hypr/hyprlock.conf;
   home.file.".config/hypr/hyprpaper.conf".source =
     ../../dotfiles/nord1/hypr/hyprpaper.conf;
-  home.file.".config/hypr/wall1.png".source =
-    ../../dotfiles/nord1/walls/wall1.png;
   home.file.".config/waybar/config".source =
     ../../dotfiles/nord1/waybar/config.jsonc;
   home.file.".config/waybar/style.css".source =

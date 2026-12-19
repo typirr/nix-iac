@@ -1,5 +1,3 @@
-{ pkgs, ... }:
-
-{
+{ pkgs, ... }:{
   environment.systemPackages = [ pkgs.hyprpolkitagent ];
 }

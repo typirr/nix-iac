@@ -67,6 +67,7 @@
   ../../../modules/desktop/tools/nwg-look.nix
   ../../../modules/desktop/tools/playerctl.nix
   ../../../modules/desktop/tools/brightnessctl.nix
+  ../../../modules/desktop/tools/dunst.nix
 
   ../../../modules/utilities/emacs.nix
   ../../../modules/utilities/qbittorrent.nix
