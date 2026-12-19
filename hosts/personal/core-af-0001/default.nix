@@ -24,7 +24,7 @@
   ../../../modules/social/mumble.nix
   ../../../modules/social/vesktop.nix
   
-  ../../../modules/web-browser/firefox.nix
+  ../../../modules/web-browser/librewolf.nix
   ../../../modules/web-browser/tor-browser.nix
   
   ../../../modules/media/players/mpv.nix
@@ -35,6 +35,9 @@
   
   ../../../modules/screenshot/flameshot.nix
   
+  ../../../modules/services/dbus.nix
+  ../../../modules/services/gvfs.nix
+  ../../../modules/services/udisks.nix
   ../../../modules/services/syncthing.nix
   ../../../modules/services/rustdesk.nix
   ../../../modules/services/xdg-portals.nix
@@ -45,9 +48,25 @@
   ../../../modules/audio/qpwgraph.nix
 
   ../../../modules/desktop/windowmanager/i3.nix
+  ../../../modules/desktop/windowmanager/hyprland.nix
   ../../../modules/desktop/displaymanager/ly.nix
-  ../../../modules/desktop/tools/rofi.nix   
+  ../../../modules/desktop/tools/rofi.nix
   ../../../modules/desktop/tools/lxrandr.nix
+  ../../../modules/desktop/tools/waybar.nix
+  ../../../modules/desktop/tools/fuzzel.nix
+  ../../../modules/desktop/tools/swaync.nix
+  ../../../modules/desktop/tools/hypridle.nix
+  ../../../modules/desktop/tools/hyprlock.nix
+  ../../../modules/desktop/tools/hyprpaper.nix
+  ../../../modules/desktop/tools/hyprpolkitagent.nix
+  ../../../modules/desktop/tools/cliphist.nix
+  ../../../modules/desktop/tools/grim.nix
+  ../../../modules/desktop/tools/slurp.nix
+  ../../../modules/desktop/tools/wl-clipboard.nix
+  ../../../modules/desktop/tools/nwg-displays.nix
+  ../../../modules/desktop/tools/nwg-look.nix
+  ../../../modules/desktop/tools/playerctl.nix
+  ../../../modules/desktop/tools/brightnessctl.nix
 
   ../../../modules/utilities/emacs.nix
   ../../../modules/utilities/qbittorrent.nix
@@ -59,6 +78,7 @@
   ../../../modules/utilities/package-managers/flatpak.nix
   ../../../modules/utilities/office/libreoffice.nix
   ../../../modules/utilities/office/onlyoffice.nix
+  
   ../../../modules/development/java/all-temurin-jres.nix
   
   ../../../modules/virtualization/virt-manager.nix
@@ -76,14 +96,30 @@
   ../../../modules/networking/dns.nix
   ../../../modules/networking/tor.nix
   ../../../modules/networking/networkmanager.nix
-  #../../../modules/networking/vpn/proton-vpn.nix
 
   ../../../modules/fonts/jetbrains-mono-nerdfonts.nix
   ../../../modules/fonts/windows-fonts.nix
  ];
  
  # Variables
-
- custom.xdg.portals.implementations = [ pkgs.xdg-desktop-portal-termfilechooser pkgs.xdg-desktop-portal-gtk pkgs.xdg-desktop-portal-gnome ];
  
+ custom.xdg.portals = {
+   implementations = with pkgs; [
+     xdg-desktop-portal-hyprland
+     xdg-desktop-portal-gtk
+   ];
+ 
+   config = {
+     hyprland.default = [
+       "hyprland"
+       "gtk"
+     ];
+ 
+     hyprland."org.freedesktop.impl.portal.FileChooser" = [
+       "gtk"
+     ];
+   };
+ };
+
+
 }

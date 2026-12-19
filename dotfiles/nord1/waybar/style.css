@@ -1,0 +1,44 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: #2e3440;
+    color: #eceff4;
+}
+
+#workspaces button {
+    padding: 0 9px;
+    color: #d8dee9;
+    background: transparent;
+}
+
+#workspaces button.active {
+    color: #2e3440;
+    background: #88c0d0;
+    border-radius: 6px;
+}
+
+#clock {
+    color: #88c0d0;
+}
+
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#tray {
+    padding: 0 10px;
+}
+
+#pulseaudio {
+    color: #a3be8c;
+}
+
+#network {
+    color: #81a1c1;
+}
