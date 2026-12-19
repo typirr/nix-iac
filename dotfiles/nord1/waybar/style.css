@@ -27,7 +27,7 @@ window#waybar {
     color: #88c0d0;
 }
 
-#pulseaudio,
+#wireplumber,
 #network,
 #cpu,
 #memory,
@@ -35,7 +35,7 @@ window#waybar {
     padding: 0 10px;
 }
 
-#pulseaudio {
+#wireplumber {
     color: #a3be8c;
 }
 

@@ -46,6 +46,8 @@
   ../../../modules/audio/pipewire.nix
   ../../../modules/audio/pavucontrol.nix
   ../../../modules/audio/qpwgraph.nix
+  ../../../modules/audio/pwvucontrol.nix
+  ../../../modules/audio/helvum.nix
 
   ../../../modules/desktop/windowmanager/i3.nix
   ../../../modules/desktop/windowmanager/hyprland.nix

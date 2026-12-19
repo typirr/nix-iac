@@ -1,8 +1,8 @@
 {
   "layer": "top",
   "position": "top",
-  "height": 34,
-  "spacing": 6,
+  "height": 24,
+  "spacing": 5,
 
   "modules-left": [
     "hyprland/workspaces",
@@ -14,7 +14,7 @@
   ],
 
   "modules-right": [
-    "pulseaudio",
+    "wireplumber",
     "network",
     "cpu",
     "memory",
@@ -28,19 +28,19 @@
 
   "clock": {
     "format": "  {:%a %d %b}    {:%H:%M}",
-    "tooltip": false
+    "tooltip": true
   },
 
-  "pulseaudio": {
+  "wireplumber": {
     "format": "  {volume}%",
     "format-muted": "󰝟  Muted",
-    "on-click": "pavucontrol"
+    "on-click": "pwvucontrol"
   },
 
   "network": {
-    "format-wifi": "  {essid}",
-    "format-ethernet": "󰈀  Ethernet",
-    "format-disconnected": "󰖪  Offline"
+    "format-wifi": "  {ipaddr}",
+    "format-ethernet": "󰈀  {ipaddr}",
+    "format-disconnected": "󱘖  Offline"
   },
 
   "cpu": {
@@ -48,7 +48,7 @@
   },
 
   "memory": {
-    "format": "󰍛  {percentage}%"
+    "format": "  {percentage}%"
   },
 
   "tray": {
