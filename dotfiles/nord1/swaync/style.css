@@ -1,0 +1,26 @@
+* {
+    font-family: "JetBrainsMono Nerd Font";
+}
+
+.control-center {
+    background: #2e3440;
+    border: 2px solid #88c0d0;
+    border-radius: 12px;
+    color: #eceff4;
+}
+
+.notification {
+    background: #3b4252;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+.notification-content {
+    padding: 8px;
+}
+
+.close-button {
+    background: #bf616a;
+    color: #eceff4;
+    border-radius: 6px;
+}
