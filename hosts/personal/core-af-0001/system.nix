@@ -4,6 +4,7 @@
 
   networking.hostName = "core-af-0001";
   
+  time.timeZone = "Etc/GMT+2";
   boot.kernelPackages = pkgs.linuxPackages_xanmod_latest;
 
   boot.loader.systemd-boot.enable = true;
