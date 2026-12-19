@@ -1,5 +1,5 @@
 # Nord1 i3 config
-exec_always feh --bg-fill ../walls/wall2.png
+exec_always feh --bg-fill /etc/nixos/dotfiles/nord1/walls/wall2.png
 exec_always soteria
 set $mod Mod4
 font pango:JetBrains Mono NF 10
@@ -100,6 +100,7 @@ gaps inner 6
 gaps outer 2
  bar {
   status_command i3status
+  position top
 
   colors {
     background #2e3440
