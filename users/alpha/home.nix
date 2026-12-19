@@ -45,8 +45,6 @@
     ../../dotfiles/nord1/swaync/config.json;
   home.file.".config/swaync/style.css".source =
     ../../dotfiles/nord1/swaync/style.css;
-  home.file.".config/gtk-4.0/settings.ini".source =
-    ../../dotfiles/nord1/gtk-4.0/settings.ini;
   
   home.packages = [
     pkgs.ripgrep
