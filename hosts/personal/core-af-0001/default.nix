@@ -50,14 +50,14 @@
   ../../../modules/audio/pwvucontrol.nix
   ../../../modules/audio/helvum.nix
 
-  ../../../modules/desktop/windowmanager/i3.nix
+  #../../../modules/desktop/windowmanager/i3.nix
   ../../../modules/desktop/windowmanager/hyprland.nix
   ../../../modules/desktop/displaymanager/ly.nix
-  ../../../modules/desktop/tools/rofi.nix
-  ../../../modules/desktop/tools/lxrandr.nix
+  #../../../modules/desktop/tools/rofi.nix
+  #../../../modules/desktop/tools/lxrandr.nix
   ../../../modules/desktop/tools/waybar.nix
   ../../../modules/desktop/tools/fuzzel.nix
-  ../../../modules/desktop/tools/swaync.nix
+  #../../../modules/desktop/tools/swaync.nix
   ../../../modules/desktop/tools/hypridle.nix
   ../../../modules/desktop/tools/hyprlock.nix
   ../../../modules/desktop/tools/hyprpaper.nix
@@ -66,7 +66,8 @@
   ../../../modules/desktop/tools/grim.nix
   ../../../modules/desktop/tools/slurp.nix
   ../../../modules/desktop/tools/wl-clipboard.nix
-  ../../../modules/desktop/tools/nwg-displays.nix
+  #../../../modules/desktop/tools/nwg-displays.nix
+  ../../../modules/desktop/tools/wdisplays.nix
   ../../../modules/desktop/tools/nwg-look.nix
   ../../../modules/desktop/tools/playerctl.nix
   ../../../modules/desktop/tools/brightnessctl.nix
