@@ -58,6 +58,7 @@
   ../../../modules/desktop/tools/waybar.nix
   ../../../modules/desktop/tools/fuzzel.nix
   #../../../modules/desktop/tools/swaync.nix
+  ../../../modules/desktop/tools/swaybg.nix
   ../../../modules/desktop/tools/hypridle.nix
   ../../../modules/desktop/tools/hyprlock.nix
   ../../../modules/desktop/tools/hyprpaper.nix
