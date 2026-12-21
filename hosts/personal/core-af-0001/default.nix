@@ -77,7 +77,9 @@
   ../../../modules/utilities/emacs.nix
   ../../../modules/utilities/qbittorrent.nix
   ../../../modules/utilities/archive-software.nix
-  ../../../modules/utilities/appimage-run.nix
+  ../../../modules/utilities/compatibility/appimage-run.nix
+  ../../../modules/utilities/compatibility/nix-ld.nix
+  ../../../modules/utilities/compatibility/nix-alien.nix
   ../../../modules/utilities/file-manager/thunar.nix
   ../../../modules/utilities/terminal-emulators/alacritty.nix
   ../../../modules/utilities/multiplexers/zellij.nix
