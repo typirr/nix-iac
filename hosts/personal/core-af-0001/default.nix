@@ -49,6 +49,7 @@
   ../../../modules/audio/qpwgraph.nix
   ../../../modules/audio/pwvucontrol.nix
   ../../../modules/audio/helvum.nix
+  ../../../modules/audio/cava.nix
 
   #../../../modules/desktop/windowmanager/i3.nix
   ../../../modules/desktop/windowmanager/hyprland.nix
@@ -79,7 +80,7 @@
   ../../../modules/utilities/archive-software.nix
   ../../../modules/utilities/compatibility/appimage-run.nix
   ../../../modules/utilities/compatibility/nix-ld.nix
-  ../../../modules/utilities/compatibility/nix-alien.nix
+  #../../../modules/utilities/compatibility/nix-alien.nix
   ../../../modules/utilities/file-manager/thunar.nix
   ../../../modules/utilities/terminal-emulators/alacritty.nix
   ../../../modules/utilities/multiplexers/zellij.nix
@@ -91,6 +92,9 @@
   
   ../../../modules/virtualization/virt-manager.nix
   ../../../modules/virtualization/qemu.nix
+
+  ../../../modules/containers/podman.nix
+  ../../../modules/containers/distrobox.nix
 
   ../../../modules/gaming/launchers/lutris.nix
   ../../../modules/gaming/launchers/heroic.nix
