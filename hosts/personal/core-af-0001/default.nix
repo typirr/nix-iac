@@ -115,6 +115,11 @@
  
  # Variables
  
+ custom.flatpak.packages = [
+   "io.github.diegopvlk.Tomatillo"
+   "com.ktechpit.whatsie"
+ ];
+
  custom.xdg.portals = {
    implementations = with pkgs; [
      xdg-desktop-portal-hyprland

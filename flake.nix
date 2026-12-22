@@ -18,18 +18,14 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     
-    #venXlibre = {
-    #  url = "git+https://codeberg.org/takagemacoed/xlibre-overlay";
-    #};
-    
-    #noctalia = {
-    #  url = "github:noctalia-dev/noctalia/cachix";
-    #  inputs.nixpkgs.follows = "nixpkgs";
-    #};
-  
+    nix-flatpak = { 
+      url = "github:gmodena/nix-flatpak/?ref=latest";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
   };
 
-  outputs = inputs@{ self, nixpkgs, sops-nix, home-manager, disko, ... }:{
+  outputs = inputs@{ self, nixpkgs, sops-nix, home-manager, disko, nix-flatpak, ... }:{
   
     nixosConfigurations = {
       
@@ -43,16 +39,14 @@
           ./hosts/personal/core-af-0001/default.nix
           sops-nix.nixosModules.sops
 	  disko.nixosModules.disko
-          home-manager.nixosModules.home-manager 
-	  {
+          nix-flatpak.nixosModules.nix-flatpak
+          home-manager.nixosModules.home-manager {
             home-manager.backupFileExtension = "hmbackup";
 	    home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
             home-manager.users.core = import ./users/core/home.nix; 
 	    home-manager.users.alpha = import ./users/alpha/home.nix;
 	  }
-          #venXlibre.nixosModules.overlay-xlibre-xserver
-	  #venXlibre.nixosModules.overlay-all-xlibre-drivers
 	];
       
       };
