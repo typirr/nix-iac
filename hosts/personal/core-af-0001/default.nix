@@ -78,6 +78,7 @@
   ../../../modules/utilities/emacs.nix
   ../../../modules/utilities/qbittorrent.nix
   ../../../modules/utilities/archive-software.nix
+  ../../../modules/utilities/localsend.nix
   ../../../modules/utilities/compatibility/appimage-run.nix
   ../../../modules/utilities/compatibility/nix-ld.nix
   #../../../modules/utilities/compatibility/nix-alien.nix
@@ -87,6 +88,7 @@
   ../../../modules/utilities/package-managers/flatpak.nix
   ../../../modules/utilities/office/libreoffice.nix
   ../../../modules/utilities/office/onlyoffice.nix
+  ../../../modules/utilities/llms/llama-cpp.nix
   
   ../../../modules/development/java/all-temurin-jres.nix
   
