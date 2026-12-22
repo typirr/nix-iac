@@ -118,6 +118,7 @@
  custom.flatpak.packages = [
    "io.github.diegopvlk.Tomatillo"
    "com.ktechpit.whatsie"
+   "io.freetubeapp.FreeTube"
  ];
 
  custom.xdg.portals = {
