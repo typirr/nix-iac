@@ -15,6 +15,8 @@
     22000 22076 22027 # syncthing
     
     21115 21116 21117 21118 21119 # rustdesk
+
+    5037 5555 5554 # android-tools
   ];
 
   networking.firewall.allowedUDPPorts = [
