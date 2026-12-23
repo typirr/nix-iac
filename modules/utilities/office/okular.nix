@@ -1,3 +1,3 @@
 { pkgs, ... }:{
- environment.systemPackges = [ pkgs.kdePackages.okular ];
+ environment.systemPackages = [ pkgs.kdePackages.okular ];
 }
