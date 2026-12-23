@@ -88,6 +88,7 @@
   ../../../modules/utilities/package-managers/flatpak.nix
   ../../../modules/utilities/office/libreoffice.nix
   ../../../modules/utilities/office/onlyoffice.nix
+  ../../../modules/utilities/office/okular.nix
   ../../../modules/utilities/llms/llama-cpp.nix
   
   ../../../modules/development/java/all-temurin-jres.nix
