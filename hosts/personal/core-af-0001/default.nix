@@ -122,6 +122,7 @@
    "io.github.diegopvlk.Tomatillo"
    "com.ktechpit.whatsie"
    "io.freetubeapp.FreeTube"
+   "org.gnome.clocks"
  ];
 
  custom.xdg.portals = {
