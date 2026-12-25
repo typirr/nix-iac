@@ -83,7 +83,7 @@
   ../../../modules/utilities/compatibility/nix-ld.nix
   #../../../modules/utilities/compatibility/nix-alien.nix
   ../../../modules/utilities/file-manager/thunar.nix
-  ../../../modules/utilities/text-editor/mousepad.nix
+  ../../../modules/utilities/text-editors/mousepad.nix
   ../../../modules/utilities/terminal-emulators/alacritty.nix
   ../../../modules/utilities/multiplexers/zellij.nix
   ../../../modules/utilities/package-managers/flatpak.nix
