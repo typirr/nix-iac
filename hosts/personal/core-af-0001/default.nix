@@ -43,6 +43,7 @@
   ../../../modules/services/rustdesk.nix
   ../../../modules/services/xdg-portals.nix
   ../../../modules/services/searxng.nix
+  ../../../modules/services/tumbler.nix
 
   ../../../modules/audio/pipewire.nix
   ../../../modules/audio/pavucontrol.nix
