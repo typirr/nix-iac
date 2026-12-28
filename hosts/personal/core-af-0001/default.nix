@@ -18,6 +18,7 @@
   ../../../modules/security/sops.nix 
   ../../../modules/security/gnome-keyring.nix
   ../../../modules/security/polkit.nix
+  ../../../modules/security/soteria.pkit.nix
   ../../../modules/security/password-managers/keepassxc.nix
 
   ../../../modules/social/xmpp/gajim.nix
@@ -64,7 +65,6 @@
   ../../../modules/desktop/tools/hypridle.nix
   ../../../modules/desktop/tools/hyprlock.nix
   ../../../modules/desktop/tools/hyprpaper.nix
-  ../../../modules/desktop/tools/hyprpolkitagent.nix
   ../../../modules/desktop/tools/cliphist.nix
   ../../../modules/desktop/tools/grim.nix
   ../../../modules/desktop/tools/slurp.nix
