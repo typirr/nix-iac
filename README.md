@@ -10,9 +10,6 @@
 - `users/<username>/` — NixOS user accounts and home-manager profiles
 - `dotfiles/<theme>/` — desktop configuration files and assets
 
-## Full documentation
-See [`modules/documentation.md`](modules/documentation.md) for complete repository documentation covering the flake, host, users, profiles, every module, dotfiles, operational commands, and caveats.
-
 ## 1- Be the root user
 ``` sudo -i ```
 

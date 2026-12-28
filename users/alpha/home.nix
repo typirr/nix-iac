@@ -103,6 +103,17 @@
     };
   };
 
+  qt = {
+    enable = true;
+    platformTheme.name = "gtk3";
+    style.name = "kvantum";
+    kvantum = {
+      enable = true;
+      settings.General.theme = "Nordic";
+      themes = [ pkgs.nordic ];
+    };
+  };
+
     xdg = {
     enable = true;
 

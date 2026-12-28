@@ -27,6 +27,7 @@ lib.importModules [
 
   # Development
   "applications/development/all-temurin-jres"
+  "applications/development/opencode"
 
   # Utilities
   "applications/utilities/emacs"
