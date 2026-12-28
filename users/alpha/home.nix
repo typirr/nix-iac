@@ -15,32 +15,32 @@
       scan_timeout = 100;
     };
   };
-  home.file.".config/i3status/config".source = 
-    ../../dotfiles/nord1/i3/i3status-config;
-  home.file.".config/alacritty/alacritty.toml".source = 
-    ../../dotfiles/nord1/alacritty/alacritty.toml;
-  home.file.".config/i3/config".source = 
-    ../../dotfiles/nord1/i3/i3-config; 
-  home.file.".config/sway/config".source = 
-    ../../dotfiles/nord1/sway/sway-config;
+  home.file.".config/i3status/config".source =
+    ../../dotfiles/nord/i3status/config;
+  home.file.".config/alacritty/alacritty.toml".source =
+    ../../dotfiles/nord/alacritty/alacritty.toml;
+  home.file.".config/i3/config".source =
+    ../../dotfiles/nord/i3/config;
+  home.file.".config/sway/config".source =
+    ../../dotfiles/nord/sway/config;
   home.file.".config/rofi/config.rasi".source =
-    ../../dotfiles/nord1/rofi/config.rasi;
+    ../../dotfiles/nord/rofi/config.rasi;
   home.file.".config/hypr/hypridle.conf".source =
-    ../../dotfiles/nord1/hypr/hypridle.conf;
+    ../../dotfiles/nord/hyprland/hypridle.conf;
   home.file.".config/hypr/hyprlock.conf".source =
-    ../../dotfiles/nord1/hypr/hyprlock.conf;
+    ../../dotfiles/nord/hyprland/hyprlock.conf;
   home.file.".config/hypr/hyprpaper.conf".source =
-    ../../dotfiles/nord1/hypr/hyprpaper.conf;
+    ../../dotfiles/nord/hyprland/hyprpaper.conf;
   home.file.".config/waybar/config".source =
-    ../../dotfiles/nord1/waybar/config.jsonc;
+    ../../dotfiles/nord/waybar/config.jsonc;
   home.file.".config/waybar/style.css".source =
-    ../../dotfiles/nord1/waybar/style.css;
+    ../../dotfiles/nord/waybar/style.css;
   home.file.".config/fuzzel/fuzzel.ini".source =
-    ../../dotfiles/nord1/fuzzel/fuzzel.ini;
+    ../../dotfiles/nord/fuzzel/fuzzel.ini;
   home.file.".config/swaync/config.json".source =
-    ../../dotfiles/nord1/swaync/config.json;
+    ../../dotfiles/nord/swaync/config.json;
   home.file.".config/swaync/style.css".source =
-    ../../dotfiles/nord1/swaync/style.css;
+    ../../dotfiles/nord/swaync/style.css;
   
   home.packages = [
     pkgs.ripgrep

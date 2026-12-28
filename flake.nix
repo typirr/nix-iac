@@ -4,10 +4,6 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     
-    sops-nix = {
-      url = "github:Mic92/sops-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     home-manager = {
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -24,7 +20,7 @@
 
   };
 
-  outputs = inputs@{ self, nixpkgs, sops-nix, home-manager, disko, nix-flatpak, ... }:{
+  outputs = inputs@{ self, nixpkgs, home-manager, disko, nix-flatpak, ... }:{
   
     nixosConfigurations = {
       
@@ -35,8 +31,7 @@
           inherit inputs;
         };
 	modules = [
-          ./hosts/personal/core-af-0001/default.nix
-          sops-nix.nixosModules.sops
+          ./hosts/core-af-0001/default.nix
 	  disko.nixosModules.disko
           nix-flatpak.nixosModules.nix-flatpak
           home-manager.nixosModules.home-manager {
