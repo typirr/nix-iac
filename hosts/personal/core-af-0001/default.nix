@@ -80,6 +80,7 @@
   ../../../modules/utilities/qbittorrent.nix
   ../../../modules/utilities/archive-software.nix
   ../../../modules/utilities/localsend.nix
+  ../../../modules/utilities/freecad.nix
   ../../../modules/utilities/compatibility/appimage-run.nix
   ../../../modules/utilities/compatibility/nix-ld.nix
   #../../../modules/utilities/compatibility/nix-alien.nix
