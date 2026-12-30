@@ -1,3 +1,3 @@
 { pkgs, ... }:{
- environment.systemPackages = [ pkgs.kdenlive ];
+ environment.systemPackages = [ pkgs.kdePackages.kdenlive ];
 }
