@@ -19,13 +19,13 @@ in
     ../../users/core/default.nix
     ../../users/alpha/default.nix
   ] ++ lib.profilePaths [
-    # Core — security
+    # Core - security
     "core/security/gnome-keyring"
     "core/security/polkit"
     "core/security/soteria-polkit"
     "core/security/keepassxc"
 
-    # Core — services
+    # Core - services
     "core/services/dbus"
     "core/services/gvfs"
     "core/services/udisks"
@@ -35,23 +35,23 @@ in
     "core/services/searxng"
     "core/services/tumbler"
 
-    # Core — networking
+    # Core - networking
     "core/networking/cloudflare-warp"
     "core/networking/dns"
     "core/networking/tor"
     "core/networking/networkmanager"
 
-    # Core — virtualisation
+    # Core - virtualisation
     "core/virtualisation/virt-manager"
     "core/virtualisation/qemu"
     "core/virtualisation/podman"
     "core/virtualisation/distrobox"
 
-    # Desktop — chosen window manager / display manager
+    # Desktop - chosen window manager / display manager
     "desktop/window-managers/hyprland"
     "desktop/display-managers/ly"
 
-    # Desktop — tools
+    # Desktop - tools
     "desktop/tools/flameshot"
     "desktop/tools/waybar"
     "desktop/tools/fuzzel"
@@ -69,7 +69,7 @@ in
     "desktop/tools/brightnessctl"
     "desktop/tools/dunst"
 
-    # Desktop — audio
+    # Desktop - audio
     "desktop/audio/pipewire"
     "desktop/audio/pavucontrol"
     "desktop/audio/qpwgraph"
@@ -77,38 +77,43 @@ in
     "desktop/audio/helvum"
     "desktop/audio/cava"
 
-    # Desktop — fonts
+    # Desktop - fonts
     "desktop/fonts/jetbrains-mono-nerdfonts"
     "desktop/fonts/windows-fonts"
 
-    # Applications — browsers
+    # Applications - browsers
     "applications/browsers/librewolf"
     "applications/browsers/tor-browser"
 
-    # Applications — communication
+    # Applications - communication
     "applications/communication/gajim"
     "applications/communication/dino"
     "applications/communication/mumble"
     "applications/communication/vesktop"
     "applications/communication/kde-connect"
 
-    # Applications — media
+    # Applications - media
     "applications/media/mpv"
     "applications/media/obs-studio"
+    "applications/media/kdenlive"
     "applications/media/feh"
     "applications/media/foliate"
     "applications/media/calibre"
-
-    # Applications — office
+    
+    # Applications - Graphics
+    "applications/graphics/krita"
+    "applications/graphics/gimp"
+    
+    # Applications - office
     "applications/office/libreoffice"
     "applications/office/onlyoffice"
     "applications/office/okular"
 
-    # Applications — development
+    # Applications - development
     "applications/development/all-temurin-jres"
     "applications/development/opencode"
 
-    # Applications — utilities
+    # Applications - utilities
     "applications/utilities/emacs"
     "applications/utilities/qbittorrent"
     "applications/utilities/archive-software"
@@ -126,7 +131,7 @@ in
     "applications/utilities/android-tools"
     "applications/utilities/essentials"
 
-    # Gaming
+    # Applications - gaming
     "applications/gaming/launchers/lutris"
     "applications/gaming/launchers/heroic"
     "applications/gaming/tools/gamemode"

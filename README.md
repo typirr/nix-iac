@@ -1,8 +1,6 @@
-# HOW TO INSTALL? - 7 simple steps
-
 ## Philosophy
 
-**Everything is reusable for any purpose, in any way possible. UNIX, but more atomic.**
+**Everything is reusable for any purpose, in any way possible. UNIX, but more in the atomic side of things.**
 
 - Each module does one job.
 - Each profile exposes one atomic capability or one explicit alternative.
@@ -31,13 +29,16 @@ If a new machine type needs new primitives, add them under `modules/nixos/<domai
 
 ## Repository layout
 - `hosts/<hostname>/` — machine-specific configuration and hardware definitions (desktop, laptop, server, router, Raspberry Pi, IoT)
-- `modules/nixos/` — atomic implementation modules, grouped by domain (`core/`, `desktop/`, `applications/`; new domains such as `server/`, `network/`, `hardware/`, `iot/` fit alongside them)
+- `modules/nixos/` — atomic implementation modules, grouped by domain (`core/`, `desktop/`, `applications/`, `server/`, `network/`, `hardware/`, `iot/`, 'joe-mama/')
 - `profiles/` — atomic composable profiles mirroring `modules/nixos/`; see `profiles/README.md`
 - `lib/` — shared Nix helpers for composing modules and profiles
 - `users/<username>/` — NixOS user accounts and Home Manager profiles
 - `dotfiles/<theme>/` — desktop configuration files and assets
 
-## 1- Be the root user
+# HOW TO INSTALL???? its simple, only 7 steps! (setting swap is common-sense)
+
+## 1- Boot into a nixOS minimal ISO and be root
+get the iso from https://nixos.org/download/#nixos
 ``` sudo -i ```
 
 ## 2- Connect to the internet
@@ -48,12 +49,12 @@ If a new machine type needs new primitives, add them under `modules/nixos/<domai
 ``` cd nix-iac ```
 
 ## 4- Check available hosts
-``` tree hosts/ ```
+``` ls hosts/ ```
 
 ## 5- Verify disko configuration
 ``` cat hosts/<hostname>/disko.nix ```
 
-## 6- Partition
+## 6- Partition (btw this will demolish your storage if not set correctly)
 ``` disko --mode destroy,format,mount hosts/<hostname>/disko.nix ```
 
 ## 7- Install
