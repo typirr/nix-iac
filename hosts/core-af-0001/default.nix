@@ -119,7 +119,7 @@ in
     "applications/utilities/archive-software"
     "applications/utilities/localsend"
     "applications/utilities/freecad"
-    "applications/utilities/compatibility/appimage-run"
+    "applications/utilities/compatibility/appimages"
     "applications/utilities/compatibility/nix-ld"
     "applications/utilities/thunar"
     "applications/utilities/mousepad"
